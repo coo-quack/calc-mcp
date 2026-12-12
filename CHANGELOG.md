@@ -2,6 +2,15 @@
 
 All notable changes to Calc MCP are documented here.
 
+## v2.1.8 (2026-12-12)
+
+### Maintenance
+
+- Lock file maintenance (#286, #290), which moves the bundled @babel/runtime to 7.29.17
+- Build and test with Node.js 26.15.0 (#287, #291)
+- Update @biomejs/biome to 2.6.10 (#289)
+- Update actions/setup-node to v7.2.0 (#288)
+
 ## v2.1.7 (2026-11-26)
 
 ### Maintenance
