@@ -109,12 +109,14 @@ Registration: import in `src/index.ts` → add to `tools` array.
 ### Changelog Policy
 
 - Do NOT update `CHANGELOG.md` in feature PRs
-- Changelog entries are created only in the release PR
+- For a regular release, changelog entries are created only in the release preparation PR
 - The canonical changelog file is `CHANGELOG.md` (root); `docs/changelog.md` is a symlink to it for VitePress
 
 ### Release PR Process
 
-1. **Branch**: Create `release/vX.Y.Z` from `develop`
+A regular release takes two PRs: a preparation PR into `develop`, then the release PR from `develop` into `main`.
+
+1. **Branch**: Create `chore/release-X.Y.Z` from `develop`
 2. **Version bump**: Update `version` in `package.json`, the pinned version in `.claude-plugin/plugin.json` and `.mcp.json`, and the pinned `@coo-quack/calc-mcp@X.Y.Z` references in `README.md`, `docs/install.md`, `docs/getting-started.md`, and `docs/troubleshooting.md` (`tests/version-sync.test.ts` enforces this)
 3. **Changelog**: Update `CHANGELOG.md`
    - Add a new `## vX.Y.Z (YYYY-MM-DD)` section at the top (below the heading)
@@ -126,8 +128,9 @@ Registration: import in `src/index.ts` → add to `tools` array.
    - `docs/examples.md` — usage examples
    - `README.md` — tool table, examples
 5. **Commit**: Single commit with message `chore: release vX.Y.Z`
-6. **PR**: Title `chore: release vX.Y.Z`, target `main`
-7. **After merge**: `release.yml` automatically handles npm publish, git tag, and GitHub Release
+6. **Preparation PR**: Title `chore: release vX.Y.Z`, target `develop`
+7. **Release PR**: After the preparation PR is merged, open a PR from `develop` to `main` titled `release: vX.Y.Z`
+8. **After the release PR is merged**: `release.yml` automatically handles npm publish, git tag, and GitHub Release
    - GitHub Release notes are extracted from the `## vX.Y.Z` section in `CHANGELOG.md`
 
 ### Release Notes Format
