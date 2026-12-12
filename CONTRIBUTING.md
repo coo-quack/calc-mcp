@@ -60,7 +60,8 @@ If the backport PR has conflicts, resolve them manually before merging.
 
 ## Release Checklist
 
-When bumping a version, open a PR from `develop` → `main` with:
+For a regular release, land the items below on `develop` with a preparation PR (`chore/release-X.Y.Z` → `develop`,
+titled `chore: release vX.Y.Z`), then open the release PR from `develop` → `main`, which carries those items to `main`:
 
 1. Update `version` in `package.json`
 2. Update `CHANGELOG.md` with a new `## vX.Y.Z (YYYY-MM-DD)` section
@@ -82,7 +83,7 @@ The documentation site is also redeployed automatically on merge to `main`.
 
 ## Pull Requests
 
-- Feature PRs target `develop`, release/hotfix PRs target `main`
+- Feature PRs and release preparation PRs target `develop`; release and hotfix PRs target `main`
 - Follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, etc.)
 - All tests must pass (`bun test`)
 - Lint must pass (`bun run lint`)
