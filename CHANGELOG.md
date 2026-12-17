@@ -2,6 +2,18 @@
 
 All notable changes to Calc MCP are documented here.
 
+## v2.1.9 (2026-12-18)
+
+### Maintenance
+
+- Lock file maintenance (#299), which moves the bundled @babel/runtime to 7.29.19
+- Update @biomejs/biome to 2.6.11 (#298)
+- Remove the stale `server.json` from the repository; the MCP Registry workflow generates its own when it publishes (#296)
+
+### Documentation
+
+- Describe the release preparation PR in the contributor documentation (#295, #297)
+
 ## v2.1.8 (2026-12-12)
 
 ### Maintenance
