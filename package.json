@@ -23,7 +23,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@types/bun": "latest",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitepress": "2.0.0-alpha.19"
   },
   "homepage": "https://coo-quack.github.io/calc-mcp/",
