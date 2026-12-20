@@ -1,6 +1,6 @@
 {
   "name": "@coo-quack/calc-mcp",
-  "version": "2.1.9",
+  "version": "2.1.10",
   "mcpName": "io.github.coo-quack/calc-mcp",
   "description": "21 MCP tools for math, randomness, dates, encoding, hashing, and more — deterministic and accurate.",
   "type": "module",
@@ -23,7 +23,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@types/bun": "latest",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitepress": "2.0.0-alpha.19"
   },
   "homepage": "https://coo-quack.github.io/calc-mcp/",
@@ -32,7 +32,7 @@
     "url": "git+https://github.com/coo-quack/calc-mcp.git"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "date-fns": "4.4.0",
     "mathjs": "15.3.0",
     "yaml": "2.9.1",

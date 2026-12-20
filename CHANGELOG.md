@@ -2,6 +2,16 @@
 
 All notable changes to Calc MCP are documented here.
 
+## v2.1.10 (2026-12-20)
+
+### Maintenance
+
+- Update @modelcontextprotocol/sdk to 1.32.3 (#304)
+- Build and test with Node.js 26.15.1 (#306)
+- Update typescript to 7.1.2 (#305)
+- Update actions/upload-pages-artifact to v5.0.1 (#303)
+- Update actions/create-github-app-token to v3.5.0 (#307)
+
 ## v2.1.9 (2026-12-18)
 
 ### Maintenance
