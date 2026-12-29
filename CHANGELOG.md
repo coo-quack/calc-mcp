@@ -2,6 +2,13 @@
 
 All notable changes to Calc MCP are documented here.
 
+## v2.1.11 (2026-12-29)
+
+### Maintenance
+
+- Lock file maintenance (#311, #313), which moves the bundled ajv to 8.21.0, fast-deep-equal to 3.1.5 and @babel/runtime to 7.29.20
+- Update @biomejs/biome to 2.6.12 (#312)
+
 ## v2.1.10 (2026-12-20)
 
 ### Maintenance
