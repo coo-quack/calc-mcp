@@ -42,5 +42,6 @@
     "dist/index.js",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "packageManager": "bun@1.5.0"
 }
