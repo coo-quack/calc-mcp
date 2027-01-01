@@ -2,6 +2,14 @@
 
 All notable changes to Calc MCP are documented here.
 
+## v2.1.12 (2027-01-01)
+
+No functional changes since v2.1.11.
+
+### Maintenance
+
+- Pin Bun to 1.5.0 through `packageManager` in package.json (#317)
+
 ## v2.1.11 (2026-12-29)
 
 ### Maintenance
